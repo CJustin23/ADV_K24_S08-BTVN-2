@@ -23,9 +23,9 @@ Mở terminal trong thư mục `todo-api` của bài này (Git Bash hoặc termi
 
 Mở `todo-api/data/tasks.json`. Ghi số việc theo dạng `#1, #2`.
 
-- B1. Việc có tên chứa "đăng nhập": ...
-- B2. Việc chưa có hạn (`due_date` là `null`): ...
-- B3. Việc của người phụ trách số 3 (`assignee_id` là 3): ...
+- B1. Việc có tên chứa "đăng nhập": #1, #5
+- B2. Việc chưa có hạn (`due_date` là `null`): #4
+- B3. Việc của người phụ trách số 3 (`assignee_id` là 3): #1, #5
 
 ## Phần C. Lời người yêu cầu thuộc phần nào
 
