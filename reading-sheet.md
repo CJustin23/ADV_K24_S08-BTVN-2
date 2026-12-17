@@ -49,9 +49,11 @@ Mở `todo-api/data/tasks.json`. Ghi số việc theo dạng `#1, #2`.
 
 Ghi ít nhất 3 điều mà `requester-notes.md` **không** nói nhưng spec phải chốt (agent sẽ hỏi bạn, hoặc bạn tự quyết). Mỗi điều một gạch đầu dòng, viết thành câu hỏi.
 
-- ...
-- ...
-- ...
+- Khoảng lọc theo hạn "từ ngày ... đến ngày ..." có bao gồm cả hai ngày biên (`>=` ngày bắt đầu và `<=` ngày kết thúc) không, và có cho phép chỉ truyền một đầu (chỉ "từ ngày" hoặc chỉ "đến ngày") hay bắt buộc truyền đủ cả hai?
+- Nếu ngày bắt đầu lớn hơn ngày kết thúc (ví dụ từ `2026-12-20` đến `2026-12-10`) thì server trả lỗi HTTP 400 (`INVALID_QUERY`) hay trả HTTP 200 với mảng rỗng `[]`?
+- Khi lọc theo người phụ trách với một mã số nguyên dương nhưng không tồn tại trong danh sách thành viên (ví dụ `999`) thì server trả HTTP 200 mảng rỗng `[]` hay báo lỗi 400 (`INVALID_ASSIGNEE` / `INVALID_QUERY`), còn nếu giá trị không phải số nguyên dương (ví dụ `abc`, `0`, `-1`) thì trả mã lỗi nào?
+- Khi các tham số lọc khác ngoài ô tìm (như trạng thái `done`, người phụ trách, hoặc ngày hạn) được gửi với giá trị rỗng (ví dụ `?assignee_id=` hoặc `?due_from=`) thì server bỏ qua như ô tìm hay báo lỗi 400 `INVALID_QUERY`?
+- Tên chính xác của các tham số query mới (ví dụ `q`, `assignee_id`, `due_from`, `due_to`), định dạng ngày hợp lệ (`YYYY-MM-DD`), mã lỗi khi truyền ngày không có thật (như `2026-02-30`: `INVALID_QUERY` hay `INVALID_DATE`), và cách xử lý khi một tham số xuất hiện lặp lại nhiều lần (như `?done=true&done=false`) sẽ chốt thế nào?
 
 ## Phần E. Preset quyền (không bắt buộc, chỉ khi đã cài Antigravity)
 
