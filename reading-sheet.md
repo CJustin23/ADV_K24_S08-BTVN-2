@@ -57,11 +57,11 @@ Ghi ít nhất 3 điều mà `requester-notes.md` **không** nói nhưng spec ph
 
 ## Phần E. Preset quyền (không bắt buộc, chỉ khi đã cài Antigravity)
 
-Mở Settings > General > Global Permissions > Permission preset, ghi preset đang chọn (Request Review, Auto hoặc Turbo): ...
+Mở Settings > General > Global Permissions > Permission preset, ghi preset đang chọn (Request Review, Auto hoặc Turbo): Request Review
 
 ## Tự kiểm trước khi nộp
 
-- [ ] Chạy `node check-sheet.js` (đứng ở thư mục bài, nơi có tệp này): mọi dòng phải là `Đạt`.
-- [ ] Phần A khớp đúng điều bạn thấy khi tự chạy lệnh (công cụ cũng chạy lại các lệnh đó để so).
-- [ ] Phần C mỗi dòng chỉ một chữ trong bảy chữ đã cho.
-- [ ] Phần D là câu hỏi mà `requester-notes.md` thật sự không trả lời.
+- [x] Chạy `node check-sheet.js` (đứng ở thư mục bài, nơi có tệp này): mọi dòng phải là `Đạt`.
+- [x] Phần A khớp đúng điều bạn thấy khi tự chạy lệnh (công cụ cũng chạy lại các lệnh đó để so).
+- [x] Phần C mỗi dòng chỉ một chữ trong bảy chữ đã cho.
+- [x] Phần D là câu hỏi mà `requester-notes.md` thật sự không trả lời.
