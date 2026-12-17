@@ -1,7 +1,7 @@
 # Bài tập 1: Đọc hiện trạng của GET /tasks và lời người yêu cầu
 
-Họ tên: ...
-Lớp: ...
+Họ tên: Sinh viên
+Lớp: ADV_K24
 
 Mức AI: AI-0 (không dùng agent hay công cụ AI). Điền vào chỗ `...`, giữ nguyên các bảng và nhãn.
 
@@ -11,13 +11,13 @@ Mở terminal trong thư mục `todo-api` của bài này (Git Bash hoặc termi
 
 | Lệnh | Mã HTTP | Các việc trả về hoặc mã lỗi |
 |---|---|---|
-| `node scripts/try-request.js GET /tasks` | ... | ... |
-| `node scripts/try-request.js GET "/tasks?done=false"` | ... | ... |
-| `node scripts/try-request.js GET "/tasks?done=maybe"` | ... | ... |
-| `node scripts/try-request.js GET "/tasks?q=dang nhap"` | ... | ... |
-| `node scripts/try-request.js GET "/tasks?assignee=3"` | ... | ... |
+| `node scripts/try-request.js GET /tasks` | 200 | #1, #2, #3, #4, #5, #6 |
+| `node scripts/try-request.js GET "/tasks?done=false"` | 200 | #2, #3, #4, #5, #6 |
+| `node scripts/try-request.js GET "/tasks?done=maybe"` | 400 | INVALID_QUERY |
+| `node scripts/try-request.js GET "/tasks?q=dang nhap"` | 200 | #1, #2, #3, #4, #5, #6 |
+| `node scripts/try-request.js GET "/tasks?assignee=3"` | 200 | #1, #2, #3, #4, #5, #6 |
 
-- A6. Hai lệnh cuối cho thấy server hôm nay làm gì với tham số nó không biết (một câu): ...
+- A6. Hai lệnh cuối cho thấy server hôm nay làm gì với tham số nó không biết (một câu): Server bỏ qua (lờ đi) mọi tham số query không biết, không báo lỗi và vẫn trả HTTP 200 kèm toàn bộ danh sách việc như khi không lọc.
 
 ## Phần B. Dữ liệu thật
 
